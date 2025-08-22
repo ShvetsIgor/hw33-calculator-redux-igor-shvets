@@ -1,0 +1,75 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Контейнер калькулятора */
+.calculator {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Дисплей */
+.display {
+  background: #222;
+  color: white;
+  font-size: 2rem;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: right;
+}
+
+/* Сетка кнопок */
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 60px); /* фиксированная ширина */
+  grid-template-rows: repeat(5, 60px);    /* фиксированная высота */
+  gap: 10px;
+  justify-content: center; /* центрируем сетку внутри блока */
+}
+
+/* Кнопки */
+button {
+  font-size: 1.4rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #333;
+  color: white;
+  transition: all 0.2s;
+}
+
+button:active {
+  transform: scale(0.95);
+  opacity: 0.8;
+}
+
+/* Операторы */
+.operator {
+  background: #ff9500;
+}
+
+/* Очистка */
+.clear {
+  background: #d9534f;
+}
+
+/* Равно */
+.equal {
+  background: #28a745;
+}
+
+/* Цифра 0 обычная, без растягивания */
+.zero {
+  grid-column: auto;
+}
